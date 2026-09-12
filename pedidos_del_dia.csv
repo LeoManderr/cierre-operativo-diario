@@ -1,0 +1,18 @@
+id_pedido,fecha,hora,cliente,producto,cantidad,precio_unitario,total,medio_pago,estado
+PED001,2026-07-06,12:05,Juan Perez,Pizza Muzzarella,2,3500,7000,efectivo,completado
+PED002,2026-07-06,12:15,Maria Gomez,Pizza Napolitana,1,4000,4000,tarjeta,completado
+PED003,2026-07-06,12:30,Carlos Ruiz,Pizza Fugazzeta,3,3800,11400,transferencia,completado
+PED004,2026-07-06,12:45,Ana Lopez,Empanadas de Carne,6,500,3000,efectivo,completado
+PED005,2026-07-06,13:00,Pedro Sanchez,Pizza Especial,2,4500,9000,tarjeta,completado
+PED006,2026-07-06,13:10,Lucia Fernandez,Pizza Muzzarella,1,3500,3500,transferencia,completado
+PED007,2026-07-06,13:25,Jorge Diaz,Pizza Napolitana,2,4000,8000,efectivo,pendiente
+PED008,2026-07-06,13:40,Sofia Torres,Pizza Fugazzeta,2,3800,7600,tarjeta,cancelado
+PED009,2026-07-06,13:55,Martin Alvarez,Pizza Especial,3,4500,12000,efectivo,completado
+PED010,2026-07-06,14:05,Elena Castro,Empanadas de Jamon y Queso,,600,3600,transferencia,completado
+PED011,2026-07-06,14:20,Diego Romero,Pizza Muzzarella,2,3500,7000,tarjeta,completado
+PED012,2026-07-06,14:35,Valentina Ortiz,Pizza Napolitana,1,4000,4000,efectivo,completado
+PED013,2026-07-06,14:50,Federico Molina,Pizza Fugazzeta,2,3800,7600,transferencia,completado
+PED014,2026-07-06,15:05,Camila Herrera,Empanadas de Carne,4,500,2000,tarjeta,completado
+PED015,2026-07-06,15:20,Nicolas Vega,Pizza Especial,1,4500,4500,efectivo,completado
+PED016,2026-07-06,15:35,Julieta Paz,Pizza Muzzarella,2,3500,7000,transferencia,completado
+PED017,2026-07-06,15:50,Rodrigo Ibañez,Pizza Muzzarella,2,9000,18000,transferencia,completado
